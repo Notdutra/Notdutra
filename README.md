@@ -1,49 +1,19 @@
-# 👾 About Me:
-Hey! My name is Arthur, and I am passionate about crafting clean code and solving complex problems. Currently diving deep into JavaScript and web development. Proficient in Python, Java, Spring, SQL, Oracle, HTML, and CSS. Outside of coding, I enjoy gaming, watching movies and series, hiking, traveling, and exploring new places. I’m excited to continue growing my skills and tackle new challenges in full-stack development. Continuously evolving and driven by curiosity.
+## Hi, I’m Arthur Dutra
 
-<br />
+I’m a full-stack developer based in Alberta, Canada, and the founder of [Barley](https://usebarley.app/). I’m **open to full-stack roles**. Previously, I built product search and filtering APIs at Panvel and worked on automation tools at Dell Technologies.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/art.dutra)
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16.svg?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/19695431)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@_notdutra)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthursdutra/)
+[Portfolio](https://www.notdutra.dev/) · [Résumé (PDF)](https://www.notdutra.dev/Arthur-Dutra-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arthursdutra/) · [Email](mailto:notdutra@gmail.com)
 
-<br />
+### What I’m building
 
-### 🧰 Languages and Tools
+**Barley** helps restaurant teams plan shifts, check stock and finish opening and closing tasks. I build the mobile workflows, restaurant permissions and subscription billing with TypeScript, Next.js, PostgreSQL, Supabase and Stripe.
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img alt="Java" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-  <img alt="Python" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-  <img alt="JavaScript" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
-  <img alt="TypeScript" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
-  <img alt="Swift" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" />
-  <img alt="Dart" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" />
-  <img alt="SQL" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-  <img alt="Oracle" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" />
-  <img alt="MongoDB" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" />
-  <img alt="Bootstrap" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
-  <img alt="Spring" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
-  <img alt="Git" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img alt="HTML" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img alt="CSS" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img alt="React" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-  <img alt="NodeJS" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img alt="Flutter" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />
-  <img alt="Prolog" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prolog/prolog-plain.svg" />
-  <img alt="GitHub" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-  <img alt="Postman" width="40px" style="padding: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" />
-</div>
-<br />
-<br />
+One problem I enjoyed solving was deciding where to record a 1 a.m. close. A kitchen can still be finishing Monday’s work on Tuesday morning. I built a business-day rule around each location’s time zone and cutoff, with tests on both sides of the rollover.
 
-## 🖥️ Operating Systems
-![Linux](https://img.shields.io/badge/Linux-%23000000.svg?style=for-the-badge&logo=linux&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-%230A0A0A.svg?style=for-the-badge&logo=windows&logoColor=white)
-<br />
-<br />
+[Explore the interactive case study](https://www.notdutra.dev/barley/) · [Try the checklist with sample data](https://usebarley.app/features/checklists)
 
-## 🏆 Codewars:
-![Codewars](https://github.r2v.ch/codewars?user=Notdutra&stroke=%23BB432C)
+### More work
+
+- [List Diff](https://listdiff.notdutra.dev/) compares pasted lists and flags missing entries, moved rows and likely typos.
+- [Pomodori](https://pomodori.notdutra.dev/) is a focus timer with adjustable work sessions, breaks and alerts. [Source](https://github.com/Notdutra/Pomodori)
+- [Portfolio source](https://github.com/Notdutra/Personal-Website) includes the interactive business-day example and my Next.js site.
