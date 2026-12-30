@@ -4,13 +4,13 @@ I’m a full-stack developer based in Alberta, Canada, and the founder of [Barle
 
 [Portfolio](https://www.notdutra.dev/) · [Résumé (PDF)](https://www.notdutra.dev/Arthur-Dutra-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arthursdutra/) · [Email](mailto:notdutra@gmail.com)
 
-### Building Barley while bartending
+### Building Barley behind the bar
 
-At the restaurant where I work, servers used to read numbers off a receipt while a manager typed them into a computer. I built a guided tip-out that lets each server enter those numbers on their phone. For several months, my coworkers used Barley to handle tip-outs and keep track of recurring jobs like cleaning the grills.
+Our recipe book was a PDF on an iPad. Searching for a lime margarita meant wading through every mention of lime juice and lime wedges. I built a search that lets me look up a drink by name, switch to ingredients and accept a suggested word with the space bar.
 
-I’m the only developer on [Barley](https://usebarley.app/). I use TypeScript, React, Next.js and PostgreSQL on Supabase, with Stripe for subscriptions.
+I’m the only developer behind [Barley](https://usebarley.app/). For several months, my coworkers and I used it to find recipes, count stock, handle tip-outs and get through our opening lists. I built it with TypeScript, React, Next.js and PostgreSQL on Supabase, with Stripe for subscriptions.
 
-One bug I missed at first was the time between a coworker agreeing to cover a shift and a manager approving it. Someone could pick up another shift in between. I added a second availability check in the same database transaction that reassigns the shift.
+The demo recreates a scheduling bug I fixed. A coworker could agree to cover Friday, pick up an overlapping shift and still get approved for both. I added a second availability check in the same PostgreSQL transaction that reassigns the shift.
 
 [Read the case study](https://www.notdutra.dev/barley/) · [Try the shift swap](https://www.notdutra.dev/barley/#shift-swap) · [Try the tip-out calculator](https://usebarley.app/features/tip-outs)
 
