@@ -4,16 +4,18 @@ I’m a full-stack developer based in Alberta, Canada, and the founder of [Barle
 
 [Portfolio](https://www.notdutra.dev/) · [Résumé (PDF)](https://www.notdutra.dev/Arthur-Dutra-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arthursdutra/) · [Email](mailto:notdutra@gmail.com)
 
-### What I’m building
+### Building Barley while bartending
 
-**Barley** helps restaurant teams plan shifts, check stock and finish opening and closing tasks. I build the mobile workflows, restaurant permissions and subscription billing with TypeScript, Next.js, PostgreSQL, Supabase and Stripe.
+At the restaurant where I work, servers used to read numbers off a receipt while a manager typed them into a computer. I built a guided tip-out that lets each server enter those numbers on their phone. For several months, my coworkers used Barley to handle tip-outs and keep track of recurring jobs like cleaning the grills.
 
-One problem I enjoyed solving was deciding where to record a 1 a.m. close. A kitchen can still be finishing Monday’s work on Tuesday morning. I built a business-day rule around each location’s time zone and cutoff, with tests on both sides of the rollover.
+I’m the only developer on [Barley](https://usebarley.app/). I use TypeScript, React, Next.js and PostgreSQL on Supabase, with Stripe for subscriptions.
 
-[Explore the interactive case study](https://www.notdutra.dev/barley/) · [Try the checklist with sample data](https://usebarley.app/features/checklists)
+One bug I missed at first was the time between a coworker agreeing to cover a shift and a manager approving it. Someone could pick up another shift in between. I added a second availability check in the same database transaction that reassigns the shift.
+
+[Read the case study](https://www.notdutra.dev/barley/) · [Try the shift swap](https://www.notdutra.dev/barley/#shift-swap) · [Try the tip-out calculator](https://usebarley.app/features/tip-outs)
 
 ### More work
 
 - [List Diff](https://listdiff.notdutra.dev/) compares pasted lists and flags missing entries, moved rows and likely typos.
 - [Pomodori](https://pomodori.notdutra.dev/) is a focus timer with adjustable work sessions, breaks and alerts. [Source](https://github.com/Notdutra/Pomodori)
-- [Portfolio source](https://github.com/Notdutra/Personal-Website) includes the interactive business-day example and my Next.js site.
+- [Portfolio source](https://github.com/Notdutra/Personal-Website) includes the [shift swap demo](https://github.com/Notdutra/Personal-Website/blob/main/src/app/barley/ShiftSwap.tsx) and my Next.js site.
