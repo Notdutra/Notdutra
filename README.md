@@ -1,6 +1,6 @@
 ## Hi, I’m Arthur Dutra
 
-I’m a full-stack developer based in Alberta, Canada, and the founder of [Barley](https://usebarley.app/). I’m **open to full-stack roles**. Previously, I built product search and filtering APIs at Panvel and worked on automation tools at Dell Technologies.
+I’m a full-stack developer based in Alberta, Canada, and the founder of [Barley](https://usebarley.app/). I’m **open to full-stack roles**. Previously, I built APIs at Panvel and worked on internal tools at Dell Technologies.
 
 [Portfolio](https://www.notdutra.dev/) · [Résumé (PDF)](https://www.notdutra.dev/Arthur-Dutra-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arthursdutra/) · [Email](mailto:notdutra@gmail.com)
 
